@@ -7,7 +7,7 @@ A fast, lightweight CLI tool to decode and inspect JWT tokens. Built with [Bun](
 ### Quick Install (Linux/macOS)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bsreeram08/jwt-cli/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bsreeram08/jwt-cli/master/install.sh | bash
 ```
 
 ### Manual Installation

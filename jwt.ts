@@ -243,7 +243,7 @@ function decodeJwt(token: string) {
 async function checkForUpdate(): Promise<void> {
   console.log(`${COLORS.dim}Checking for updates...${COLORS.reset}`);
   console.log(`\nTo update, run:`);
-  console.log(`${COLORS.cyan}  curl -fsSL ${REPO_URL}/raw/main/install.sh | bash${COLORS.reset}\n`);
+  console.log(`${COLORS.cyan}  curl -fsSL https://raw.githubusercontent.com/bsreeram08/jwt-cli/master/install.sh | bash${COLORS.reset}\n`);
 }
 
 function showVersion(): void {
