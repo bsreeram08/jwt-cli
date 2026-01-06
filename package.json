@@ -1,0 +1,16 @@
+{
+  "name": "jwt-cli",
+  "version": "1.0.0",
+  "description": "A simple CLI tool to decode and inspect JWT tokens",
+  "module": "jwt.ts",
+  "type": "module",
+  "bin": {
+    "jwt": "./jwt.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
