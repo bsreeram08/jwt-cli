@@ -10,7 +10,7 @@ CYAN='\033[0;36m'
 NC='\033[0m' # No Color
 
 # Configuration - UPDATE THESE WITH YOUR ACTUAL VALUES
-REPO="sreeram/jwt-cli"  # GitHub username/repo
+REPO="bsreeram08/jwt-cli"
 INSTALL_DIR="/usr/local/bin"
 BINARY_NAME="jwt"
 

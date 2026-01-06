@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 
 const VERSION = "1.0.0";
-const REPO_URL = "https://github.com/sreeram/jwt-cli"; // Update this with your actual repo
+const REPO_URL = "https://github.com/bsreeram08/jwt-cli";
 
 const COLORS = {
   reset: "\x1b[0m",
